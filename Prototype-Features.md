@@ -9,6 +9,6 @@
 ### Crouch
 #### The player should be able to dodge attacks when crouched and get into smaller areas
 
-# Scrying
+# `Scrying`
 
-# Player Camera
+# `Player Camera`
