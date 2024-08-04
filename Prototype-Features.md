@@ -9,6 +9,12 @@
 ### Crouch
 #### The player should be able to dodge attacks when crouched and get into smaller areas
 
+## `Working Ideas`
+### Dash Switch
+#### If the player changes the direction they want to travel in the middle of a dash, they can do so (but only before a certain threshold/time). 
+### Small Player
+#### The main character of the game is currently pretty big with small details. I think we should make a smaller version for certain parts so that the movements can feel more precise and you can zoom out more for more complicated platforming that requires more foresight but keep the big design for slower parts of the game as well as cutsceens.  
+
 # `Scrying`
 
 # `Player Camera`
