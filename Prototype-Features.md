@@ -3,7 +3,7 @@
 #### Movement should facilitate exploration, platforming and combat. The movements should feel exciting and precise.
 
 ### Varying Jump Height
-#### Give total control over how high the player can jump by the amount of time the hold the jump button. 
+Give total control over how high the player can jump by the amount of time the hold the jump button. 
 
 ### Double Jump
 
