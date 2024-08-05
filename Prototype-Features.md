@@ -25,6 +25,17 @@
 
 # `Scrying`
 
+### The eye follows the player while the player is being controlled. When you switch to controlling the eye, you can drift a certain radius away from the player. In this state, the eye can activate certain events but does not move as the player does. Instead it drifts/floats around the map while illuminating the environment along the way. While you are controlling the eye you cannot control the player, and vise versa. When switching back to controlling the player after controlling the eye, the eye smoothly returns to the player on its own. 
+
+    What will scrying look like in game?
+    What does the eye illuminate that the player can't see without it?
+    Does the player control a separate entity or is it more like an ability that the player uses?
+    Does the player lose control of the main character when controlling the scrying eye?
+    Can the player control both the character and the eye at the same time? Like with the right joystick or the mouse?
+    Does the eye return automatically or must the player press a button?
+    Does the eye follow the player?
+
+
 # `Player Camera`
 
 ### Baseline *in demo
