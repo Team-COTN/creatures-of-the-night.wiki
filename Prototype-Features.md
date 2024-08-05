@@ -30,8 +30,8 @@
 ### Baseline *in demo
 #### This game uses a Flat 2D camera that smoothly follows the player
 
-### Non-Follow
-#### Do not follow the player when jumping in certain areas. Helps with the 'shaky camera when jumping' problem. 
+### Vertical Non-Follow
+#### Do not follow the player vertically when jumping in certain areas. Helps with the 'shaky camera when jumping' problem. 
 
 ### Discovery Pan
 #### When a new area is discovered or door has opened etc. the camera pans over to that event and then back to the player (like the Zelda puzzle music & pan). 
