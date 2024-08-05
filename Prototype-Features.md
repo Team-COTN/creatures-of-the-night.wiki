@@ -26,11 +26,8 @@
 # `Scrying`
 
 # `Player Camera`
-### Goal
-#### This game uses a Flat 2D camera that smoothly follows the player
+### Baseline- #### This game uses a Flat 2D camera that smoothly follows the player
+### Discovery Pan- When a new area is discovered or door has opened etc. the camera pans over to that event and then back to the player (like the Zelda puzzle music & pan). 
 
-### Discovery Pan
-#### When a new area is discovered or door has opened etc. the camera pans over to that event (like the Zelda puzzle music & pan). 
-
-### Discovery Pan
-#### When a new area is discovered or door has opened etc. the camera pans over to that event (like the Zelda puzzle music & pan). 
+### Lock On Areas
+#### In Boss fights and discoveries leave the camera focused on the same position. 
