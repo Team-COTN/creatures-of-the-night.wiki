@@ -1,5 +1,5 @@
 # Character Movement
-### Goal
+## Goal
 #### Movement should facilitate exploration, platforming and combat. The movements should feel exciting and precise.
 
 ### Varying Jump Height
