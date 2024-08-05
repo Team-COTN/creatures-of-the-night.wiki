@@ -1,18 +1,27 @@
-# Character Movement
-## Goal
+# Overview
+The core mechanics outlined in this document will be how players interface with the game. Our goal with these features is to focus on four key areas: combat, exploration, platforming, and story. Our goal is to deliver a prototype that integrates these elements seamlessly using only the features described below.
+
+# Key Features
+
+1. Character Movement
+2. Scrying
+3. Player Camera
+
+## Character Movement
+### Goal
 Movement should facilitate exploration, platforming and combat. The movements should feel exciting and precise.
 
-## Primary Characteristics
-### Double Jump
-### Crouch
+### Primary Characteristics
+#### Double Jump
+#### Crouch
 The player should be able to dodge attacks and explore cramped areas when crouched. 
-### Side Dash
+#### Side Dash
 When doing a dash in mid-air to the side, you should not keep falling down at all. This means that you can know exactly when to dash forward to make it directly next to where you are. Side Dash may upgrade to 8 Directional Dash later in the game? idk rn. 
 
-## Polish
-### Varying Jump Height
+### Polish
+#### Varying Jump Height
 Give total control over how high the player can jump by the amount of time the hold the jump button. 
-### Fast Fall Time (with limit): 
+#### Fast Fall Time (with limit): 
 This should make it easier to move around rather than be a hindrance. This will make exploration feel faster, freer, and give more control to the player. There should be a cap on how fast the player can eventually fall so they don't feel out of control. 
 
 ## `Working Ideas`
