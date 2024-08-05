@@ -26,10 +26,23 @@
 # `Scrying`
 
 # `Player Camera`
-### Baseline
+
+### Baseline *in demo
 #### This game uses a Flat 2D camera that smoothly follows the player
+
+### Non-Follow
+#### Do not follow the player when jumping in certain areas. Helps with the 'shaky camera when jumping' problem. 
+
 ### Discovery Pan
 #### When a new area is discovered or door has opened etc. the camera pans over to that event and then back to the player (like the Zelda puzzle music & pan). 
+
 ### Lock On Areas
 #### In Boss fights and discoveries leave the camera focused on the same position. 
+
+### Damping *in demo
+#### Smoothly transition between the current frame and the character's position.
+
+### Look-ahead
+#### In whatever direction you are traveling, move the camera slightly offset from the character in that direction. This should make up for the damping effect when traveling quickly in one direction for a long period of time (but not for short distances to avoid it being extremely jerky).
+
 
