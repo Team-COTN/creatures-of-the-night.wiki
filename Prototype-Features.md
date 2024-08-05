@@ -26,9 +26,9 @@ This should make it easier to move around rather than be a hindrance. This will 
 
 ## `Working Ideas`
 ### Dash Switch
-#### If the player changes the direction they want to travel in the middle of a dash, they can do so (but only before a certain threshold/time). 
+If the player changes the direction they want to travel in the middle of a dash, they can do so (but only before a certain threshold/time). 
 ### Small Player
-#### The main character of the game is currently pretty big with small details. I think we should make a smaller version for certain parts so that the movements can feel more precise and you can zoom out more for more complicated platforming that requires more foresight but keep the big design for slower parts of the game as well as cutsceens.  
+The main character of the game is currently pretty big with small details. I think we should make a smaller version for certain parts so that the movements can feel more precise and you can zoom out more for more complicated platforming that requires more foresight but keep the big design for slower parts of the game as well as cutsceens.  
 
 # `Scrying`
 
@@ -46,21 +46,21 @@ This should make it easier to move around rather than be a hindrance. This will 
 # `Player Camera`
 
 ### Baseline *in demo
-#### This game uses a Flat 2D camera that smoothly follows the player
+This game uses a Flat 2D camera that smoothly follows the player
 
 ### Vertical Non-Follow
-#### Do not follow the player vertically when jumping in certain areas. Helps with the 'shaky camera when jumping' problem. 
+Do not follow the player vertically when jumping in certain areas. Helps with the 'shaky camera when jumping' problem. 
 
 ### Discovery Pan
-#### When a new area is discovered or door has opened etc. the camera pans over to that event and then back to the player (like the Zelda puzzle music & pan). 
+When a new area is discovered or door has opened etc. the camera pans over to that event and then back to the player (like the Zelda puzzle music & pan). 
 
 ### Lock On Areas
-#### In Boss fights and discoveries leave the camera focused on the same position. 
+In Boss fights and discoveries leave the camera focused on the same position. 
 
 ### Damping *in demo
-#### Smoothly transition between the current frame and the character's position.
+Smoothly transition between the current frame and the character's position.
 
 ### Look-ahead
-#### In whatever direction you are traveling, move the camera slightly offset from the character in that direction. This should make up for the damping effect when traveling quickly in one direction for a long period of time (but not for short distances to avoid it being extremely jerky).
+In whatever direction you are traveling, move the camera slightly offset from the character in that direction. This should make up for the damping effect when traveling quickly in one direction for a long period of time (but not for short distances to avoid it being extremely jerky).
 
 
