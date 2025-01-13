@@ -71,7 +71,7 @@ You cannot block for a long duration. Parrying is the only way to block attacks,
 Block 
 
 ### Parry Up
-Blocks all attacks from left, right, and above, but you cannot do a revenge strike afterwards. 
+Blocks all attacks from left, right, and above, but it takes longer to "wind up" and you cannot do a revenge strike afterwards. 
 
 ### Revenge Strike 
 
