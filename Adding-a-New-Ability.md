@@ -18,8 +18,4 @@ make timers in that region
 make functionality in Functions region
 
 
-Switch dash
-
-
-
 
