@@ -1,5 +1,6 @@
 ## Sanity
-The "creatures of the night" include every creature that lives in the cave, where most of the game takes place. Some of these creatures have maintained their sanity, while others have not. #### Light
+The "creatures of the night" include every creature that lives in the cave, where most of the game takes place. Some of these creatures have maintained their sanity, while others have not. 
+#### Light
 Areas have varying levels of light. In some the player has a natural glow, others it is pitch black besides the light from the eye. As you get to darker areas of the cave, there are more corrupt enemies. You meet less friendly npcs and more "monsters".  
 
 ## Binding
