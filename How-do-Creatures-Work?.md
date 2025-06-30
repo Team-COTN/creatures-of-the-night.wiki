@@ -1,0 +1,6 @@
+The "creatures of the night" include every creature that lives in the cave, where most of the game takes place. Some of these creatures have maintained their sanity, while others have not. 
+Areas have varying levels of light. In some the player has a natural glow, others it is pitch black besides the light from the eye. As you get to darker areas of the cave, there are more corrupt enemies. You meet less friendly npcs and more "monsters".  
+When you defeat a creature, you take the orb that kept them alive with you. However, you cannot immediately use the orb for your own purposes. Orbs are formed with the creature they are bound to. This binding to an individual creature means orbs must go through a transformation in order for them to be used as healing, weaponry items, etc. In order for this transformation to occur, the creature you defeated and the person carrying the orb must have a common desire. Only then may it be re-bound. 
+The shopkeeper, who you often exchange with in the beginning, has the common desire with all the other creatures to _escape_. 
+
+The orb in Extremity, the one that fractured your mind, allows anyone to use it who wishes to protect Extremity. 
