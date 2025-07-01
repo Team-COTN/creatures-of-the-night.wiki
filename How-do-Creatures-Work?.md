@@ -9,7 +9,7 @@ It is possible to gauge how sane a creature is later in the game. The sanity wil
 When you defeat a creature, you take the orb that kept them alive with you. However, you cannot immediately use the orb for your own purposes. Orbs are formed with the creature they are bound to. This binding to an individual creature means orbs must go through a transformation in order for them to be used as healing, weaponry items, etc. In order for this transformation to occur, the creature you defeated and the person carrying the orb must have a common desire. Only then may it be re-bound. 
 The shopkeeper, who you often exchange with in the beginning, has the common desire with all the other creatures to _escape_. 
 
-##Other 
+## Other 
 The orb in Extremity, the one that fractured your mind, allows anyone to use it who wishes to protect Extremity. 
 
 ### Boss idea: 
