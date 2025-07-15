@@ -9,4 +9,16 @@ Devices of **framing**: stalagmites, foreground plants, darkness.
 The main narrative is about xenophobia and religious-rewriting. 
 Emotions: betrayal, panic/survival mode, desperation, insanity due to isolation, darkness, and corruption.
 as the player, with no memories, you are curious, filled with wonder about a strange land. These emotions contrast the dark themes of the narrative. 
-You will learn to **see yourself** in the narrative as you progress. 
+You will learn to **see yourself** in the narrative as you progress, both through recovering your memories and understanding the Divine Beings' historic role in this world.  
+
+
+Design sections:
+I Exploration and Wonder
+II Mission: Recover **Memories**, find insanity
+III: Escape, Determined, Darkness reveals itself more and you understand now. 
+IV: Extremity: Grace, Prophecy, high society, community bound, intelligent, _sane_. 
+V: Preparation, Movement, Together, Hope
+VI: Final Battle. 
+
+Stage II end: You find a statue of a Devine being with a sword stabbed in it. The creatures here are resentful, and you understand why. 
+
