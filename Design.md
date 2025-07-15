@@ -1,4 +1,4 @@
-Light is the main way to get the player's attention of where to go.
+Light is the main way to get the player's attention of where to go. Beginning sections are lighter (have ambient light). 
 
 The environment should: tell the player where to go, highlight or hide artifacts, and tell the narrative/theme. 
 
