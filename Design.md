@@ -1,9 +1,10 @@
-Light is the main way to get the players attention of where to go.
+Light is the main way to get the player's attention of where to go.
 
 The environment should: tell the player where to go, highlight or hide artifacts, and tell the narrative/theme. 
 
 ### Guidelines: 
 non-light attention grabbers: size, color: contrast & saturation, movement, particles. 
+Devices of **framing**: stalagmites, foreground plants, darkness. 
 
 The main narrative is about xenophobia and religious-rewriting. 
 Emotions: betrayal, panic/survival mode, desperation, insanity due to isolation, darkness, and corruption.
