@@ -5,6 +5,10 @@ The environment should: tell the player where to go, highlight or hide artifacts
 ### Guidelines: 
 non-light attention grabbers: size, color: contrast & saturation, movement, particles. 
 Devices of **framing**: stalagmites, foreground plants, darkness. 
+Assets: top of platforms/interactable should be simple, clear, attention grabbing.
+For COTN, the attention grabbing assets will be lighter. 
+
+
 
 The main narrative is about xenophobia and religious-rewriting. 
 Emotions: betrayal, panic/survival mode, desperation, insanity due to isolation, darkness, and corruption.
@@ -21,4 +25,10 @@ V: Preparation, Movement, Together, Hope
 VI: Final Battle. 
 
 Stage II end: You find a statue of a Devine being with a sword stabbed in it. The creatures here are resentful, and you understand why. 
+
+
+Finishing Touches: Grass moves when walked on. Enemies explode with particles similar to their color & texture (when slain). Pulsating VFX for secrets. 
+
+
+
 
