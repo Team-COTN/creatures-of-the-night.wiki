@@ -78,6 +78,8 @@ Blocks all attacks from left, right, and above, but it takes longer to "wind up"
 ### Throwing Knives
 xx
 
+# `Camera`
+
 ### Discovery Pan
 When a new area is discovered or door has opened etc. the camera pans over to that event and then back to the player (like the Zelda puzzle music & pan). 
 
